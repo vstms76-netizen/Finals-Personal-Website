@@ -79,6 +79,34 @@ section {
     animation: drift 8s ease-in-out infinite alternate;
 }
 
+.shape-two {
+    top: 60%;
+    left: 8%;
+    right: auto;
+
+    width: 140px;
+    height: 140px;
+    background-color: #ffc063;
+
+    animation-duration: 12s;
+    animation-delay: -4s;
+    animation-direction: alternate-reverse;
+}
+
+.shape-three {
+    top: 10%;
+    right: 25%;
+
+    width: 90px;
+    height: 90px;
+    background-color: transparent;
+    border: 2px solid #b7a3ff;
+    opacity: 0.3;
+
+    animation-duration: 10s;
+    animation-delay: -7s;
+}
+
 @keyframes drift {
     from {
         transform: translate(0);
