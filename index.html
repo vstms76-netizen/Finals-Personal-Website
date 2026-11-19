@@ -8,19 +8,82 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <div class="wave-background" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="none">
+        <defs>
+            <linearGradient id="ribbon-color">
+                <stop offset="0%" stop-color="#00cfff" />
+                <stop offset="50%" stop-color="#b65cff" />
+                <stop offset="100%" stop-color="#405dff" />
+            </linearGradient>
+
+            <path
+                id="ribbon-line"
+                d="M -240 150
+                   C 180 650, 470 -150, 820 180
+                   S 1320 650, 1680 100"
+            />
+
+            <g id="ribbon-lines"
+               fill="none"
+               stroke="url(#ribbon-color)"
+               stroke-width="1.5">
+                <use href="#ribbon-line" y="-70" />
+                <use href="#ribbon-line" y="-60" />
+                <use href="#ribbon-line" y="-50" />
+                <use href="#ribbon-line" y="-40" />
+                <use href="#ribbon-line" y="-30" />
+                <use href="#ribbon-line" y="-20" />
+                <use href="#ribbon-line" y="-10" />
+                <use href="#ribbon-line" y="0" />
+                <use href="#ribbon-line" y="10" />
+                <use href="#ribbon-line" y="20" />
+                <use href="#ribbon-line" y="30" />
+                <use href="#ribbon-line" y="40" />
+                <use href="#ribbon-line" y="50" />
+                <use href="#ribbon-line" y="60" />
+                <use href="#ribbon-line" y="70" />
+            </g>
+        </defs>
+
+        <g class="wave-band band-one">
+            <use href="#ribbon-lines" />
+        </g>
+
+        <g transform="translate(0 850) scale(1 -1)">
+            <g class="wave-band band-two">
+                <use href="#ribbon-lines" />
+            </g>
+        </g>
+
+        <g transform="translate(0 260)">
+            <g class="wave-band band-three">
+                <use href="#ribbon-lines" />
+            </g>
+        </g>
+    </svg>
+</div>
     <div class="floating-shape" aria-hidden="true"></div>
 
     <div class="floating-shape shape-two" aria-hidden="true"></div>
-    <div class="floating-shape shape-tree" aria-hidden="true"></div>
-
+    <div class="floating-shape shape-three" aria-hidden="true"></div>
+    <div class="floating-shape shape-four" aria-hidden="true"></div>
+    <div class="floating-shape shape-five" aria-hidden="true"></div>
+    <div class="floating-shape shape-six" aria-hidden="true"></div>
+    
     <header class="site-header">
         <a href="#about">Zandro.</a>
 
         <nav>
             <a href="#about">About</a>
+            <a href="#skills">Skillset</a>
             <a href="#projects">Projects</a>
+            <a href="contact">Contact</a>
         </nav>
     </header>
+    
+    
 
     <main>
         <section class="hero" id="about">
@@ -32,15 +95,26 @@
             <a class="button" href="#projects">Explore My Work</a>
         </section>
 
-        <article class="project-card">
-            <img src="images/Screenshot 2026-09-17 235056.png" alt="Test" loading="lazy">
-            
-            <h3>Assignment Title</h3>
+        <section id="projects">
+            <h2>My Assignments</h2>
 
-            <p>
-                Assignmes here al;alskdjf;
-            </p>
-        </article>
+            <div class="project-grid">
+                <article class="project-card">
+                    <img src="images/Screenshot 2026-09-17 235056.png" alt="Preview" loading="lazy"
+                    >
+
+                    <h3>Assignment Title</h3>
+                    <p>blah blah blah blah wahtever</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Interested in Connecting? Send me an email.</p>
+
+            <a class="button" href="mailto:zandro.delacruz@ciit.edu.ph">Email Me</a>
+        </section>
     </main>
 
 </body>
