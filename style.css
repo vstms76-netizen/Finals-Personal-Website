@@ -3,27 +3,65 @@ body {
     padding: 0 24px;
     background-color: #151520;
     color: white;
-    font-family: Arial, sans-serif;
+    font-family: "Nunito", Arial, sans-serif;
     isolation: isolate;
 }
 
-.site-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 16px;
-    padding: 16px 0;
-    position: absolute;
-    top: 0;
-    left: 24px;
-    right: 24px;
-    z-index: 1;
+h1, h2, h3, .site-header {
+    font-family: "Barlow", Arial, sans-serif;
 }
 
-.site-header a {
-    color: white;
+.site-header {
+   position: fixed;
+   top: 16px;
+   left: 24px;
+   right: 24px;
+   z-index: 10;
+
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   flex-wrap: wrap;
+   gap: 16px;
+
+   box-sizing: border-box;
+   padding: 18px 24px;
+
+   background-color: rgba(21, 21, 32, 0.3);
+   border: 1px solid rgba(183, 163, 255, 0.4);
+   border-radius: 18px;
+
+   backdrop-filter: blur(0px);
+   box-shadow: none;
+
+   transition: 
+        background-color 0.35s ease,
+        backdrop-filter 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.site-header:hover, .site-header:focus-within {
+    background-color: rgba(21, 21, 32, 0.8);
+    backdrop-filter: blur(18px);
+    border-color: rgba(183, 163, 255, 0.8);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+.site-header a, .site-header a:visited     {
+    color: #f1efff;
     text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.site-header a:hover, .site-header a:focus-visible {
+    color: #b7a3ff;
+}
+
+.site-header a:focus-visible {
+    outline: 2px solid #b7a3ff;
+    outline-offset: 6px;
+    border-radius: 4px;
 }
 
 nav {
@@ -34,6 +72,7 @@ nav {
 }
 
 section {
+    scroll-margin-top: 120px;
     padding: 64px 0;
 }
 
@@ -60,6 +99,8 @@ section {
 
 .hero h1 span {
     color: #b7a3ff;
+    font-weight: 800;
+    letter-spacing: -0.03em;
 }
 
 .hero p {
@@ -67,6 +108,14 @@ section {
     font-size: 20px;
     line-height: 1.6;
     color: #c5c5d5;
+}
+
+.hero-text {
+    padding: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    backdrop-filter: none;
 }
 
 .portrait-frame {
@@ -318,6 +367,10 @@ section {
     .floating-shape {
         animation: none;
     }
+
+    .site-header, .site-header a {
+        transition: none;
+    }
 }
 
 .project-card img {
@@ -387,6 +440,115 @@ section {
     animation-delay: -9s;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+.about-section {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 32px;
+    margin-top: 24px;
+}
+
+.about-section p {
+    color: #c5c5d5;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.about-goal {
+    padding: 24px;
+    background-color: rgba(32, 32, 48, 0.85);
+    border: 1px solid rgba(183, 163, 255, 0.3);
+    border-radius: 16px;
+}
+
+.about-goal h3 {
+    margin-top: 0;
+    color: #b7a3ff;
+}
+
+.skills-section {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.skills-section p {
+    color: #c5c5d5;
+    line-height: 1.7;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 28px;
+}
+
+.skilk-card {
+    padding: 24px;
+    background-color: rgba(32, 32, 48, 0.85);
+    border: 1px solid rgba(183, 163, 255, 0.3);
+    border-radius: 16px;
+    transition: border-color 0.25s ease;
+}
+
+.skill-card:hover {
+    border-color: #b7a3ff;
+}
+
+.skill-card h3 {
+    margin-top: 0;
+    color: #b7a3ff;
+    font-size: 24px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    margin: 20px 0 0;
+    list-style: none;
+}
+
+.skill-tags li {
+    padding: 8px 14px;
+    background-color: rgba(183, 163, 255, 0.12);
+    border-radius: 999px;
+    font-size: 14px;
+}
+
+@media (max-width: 760px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skilk-card {
+        transition: none    ;
+    }
+}
+
+@media (max-width: 760px) {
+    .about-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
 @keyframes ribbon-motion {
     from {
         transform: translate(-20px, -45px) rotate(-2deg);
@@ -434,3 +596,4 @@ section {
         transform: none;
     }
 }
+
