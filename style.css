@@ -597,3 +597,19 @@ html {
     }
 }
 
+.portrait-widget::details-content {
+    opacity: 0;
+
+    transition: opacity 0.3s ease, content-visibility 0.3s allow-discrete;
+}
+
+.portrait-widget[open]::details-content {
+    opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .portrait-widget::details-content {
+        transition: none;
+    }
+}
+
