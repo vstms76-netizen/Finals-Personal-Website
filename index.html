@@ -3,15 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Zandro | Personal Portfolio</title>
 
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
 
     <link
         href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700;800&family=Nunito:wght@400;600;700&display=swap"
         rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
     <div class="wave-background" aria-hidden="true">
     <svg viewBox="0 0 1440 900" preserveAspectRatio="none">
         <defs>
@@ -94,10 +99,17 @@
                 <h1>Hi, I'm <span>Zandro.</span></h1>
 
                 <p>
-                    an aspiring game developer learning code in college.
+                    An aspiring game developer learning code and game developmnent in college. This is where I share my work and progress.
                 </p>
 
-                <a class="button" href="#projects">Explore My Works</a>
+                <div class="hero-actions">
+                    <a class="button" href="#projects">Explore My Works</a>
+
+                    <a class="button button-outline" href="#contact">
+                        Contact Me
+                    </a>
+                </div>
+                
             </div>
 
             <details class="portrait-widget">
@@ -111,12 +123,15 @@
                     <strong>CHARACTER DISCOVERED</strong>
 
                     <p>Name: Zandro.exe</p>
-                    <p>Special ability: Amongus</p>
+                    <p>Special ability: Get real.</p>
                     <p>Current quest: Finals</p>
 
-                    <small>Click the photo again to closs</small>
+                    <small>Click the photo again to close</small>
                 </div>
             </details>
+            <a class="scroll-hint" href="#about">
+                scroll to learn more <span aria-hidden="true">↓</span>
+            </a>
         </section>
 
         <section class="about-section" id="about">
@@ -125,11 +140,13 @@
             <div class="about-layout">
                 <div class="about-story">
                     <p>
-                        I'm Zandro, a college student learning programming and exploring game development.
+                        I'm Zandro, a college student learning programming and exploring game development, and aiming to become a founder of a game development company one day.
                     </p>
 
                     <p>
-                        I'm interested in how games work and how creative ideas become playable experiences, This portfolio showcases my assignments and progress and as I learn.
+                        I'm interested in how games work and how creative ideas become playable experiences. I am also a very big and passionate gamer and a very big computer tech and peripherals enthusiast.
+                        This website showcases my assignments and progress and as I learn.
+
                     </p>
                 </div>
 
@@ -142,85 +159,188 @@
             </div>
         </section>
 
+        <section class="education-section" id="education">
+            <h2>Educational Background</h2>
+            <p>Where I'm building my foundation in programming.</p>
+            
+            <article class="education-card">
+                <span class="education-status">Currently Studying</span>
+
+                <h3>CIIT College of Innovation and Integrated Technology</h3>
+                <p class="education-course">
+                    BSEMC - Game Programming · First Year
+                </p>
+
+                <p>
+                    Learning programming, web development, database fundamentals while working towards a career in game development.
+                </p>
+            </article>
+
+            <article class="education-card">
+                <span class="education-status">Graduated</span>
+
+                <h3>GIST Gateways Institute of Science and Technology</h3>
+                <p class="education-course">
+                    Information and Communications Technologies · Senior Highschool
+                </p>
+
+                <p>
+                    Learned Programming, Computer systems servicing and LAN server setup.
+                </p>
+            </article>
+        </section>
+
 
         <section class="skills-section" id="skills">
 
             <h2>My Skillset</h2>
             <p>Skills I'm developing through my study and practice</p>
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <h3>Basic C++ Skills</h3>
+                    <p>Creating simple programs with C++</p>
 
-            <article class="skill-card">
-                <h3>Basic C++ Skills</h3>
-                <p>Creating simple programs with C++</p>
+                    <ul class="skill-tags">
+                        <li>C++</li>
+                        <li>Programming</li>
+                    </ul>
+                </article>
 
-                <ul class="skill-tags">
-                    <li>C++</li>
-                    <li>Programming</li>
-                </ul>
-            </article>
+                <article class="skill-card">
+                    <h3>SQL Database</h3>
+                    <p>Knowledge in SQL query and database management.</p>
 
-            <article class="skill-card">
-                <h3>SQL Database</h3>
-                <p>Knowledge in SQL query and database handling.</p>
+                    <ul class="skill-tags">
+                        <li>SQL</li>
+                        <li>Programming</li>
+                    </ul>
+                </article>
 
-                <ul class="skill-tags">
-                    <li>SQL</li>
-                    <li>Programming</li>
-                </ul>
-            </article>
+                <article class="skill-card">
+                    <h3>Basic CSS Styling</h3>
+                    <p>
+                        Basic knowledge of CSS.
+                    </p>
 
-            <article class="skill-card">
-                <h3>Basic CSS Styling</h3>
-                <p>
-                    Basic knowledge of CSS.
-                </p>
+                    <ul class="skill-tags">
+                        <li>CSS</li>
+                        <li>Programming</li>
+                        <li>Web Design</li>
+                    </ul>
+                </article>
 
-                <ul class="skill-tags">
-                    <li>CSS</li>
-                    <li>Programming</li>
-                    <li>Web Design</li>
-                </ul>
-            </article>
+                <article class="skill-card">
+                    <h3>HTML Fundamentals</h3>
+                    <p>
+                        Basic knowledge and understanding of HTML
+                    </p>
 
-            <article class="skill-card">
-                <h3>HTML Programming</h3>
-                <p>
-                    Basic knowledge and understanding of HTML
-                </p>
+                    <ul class="skill-tags">
+                        <li>HTML</li>
+                        <li>Programming</li>
+                        <li>Web Development</li>
+                    </ul>
+                </article>
 
-                <ul class="skill-tags">
-                    <li>HTML</li>
-                    <li>Programming</li>
-                    <li>Web Development</li>
-                </ul>
-            </article>
+                <article class="skill-card">
+                    <h3>Computer Servicing</h3>
+                    <p>
+                    Strong Knowledge in Servicing Computers, troubleshooting and Assembly.
+                    </p>
+
+                    <ul class="skill-tags">
+                        <li>Computer Servicing</li>
+                        <li>Troubleshooting</li>
+                        <li>Computer Assembly</li>
+                    
+                    </ul>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Analytical Skills</h3>
+                
+                    <ul class="skill-tags">
+                        <li>Algorithm Design</li>
+                        <li>Flowcharts</li>
+                        <li>Debugging</li>
+                        <li>SQL</li>
+                    </ul>
+                </article>   
+            </div>
         </section>
 
-
+        
         <section id="projects">
-            <h2>My Assignments</h2>
+            <h2>My Works</h2>
 
             <div class="project-grid">
                 <article class="project-card">
-                    <img src="images/Screenshot 2026-09-17 235056.png" alt="Preview" loading="lazy"
-                    >
+                 <a class="project-file"
+                        href="images/VIDEO GAME GACHA PITY RULE SYSTEM.png">
+                        <img src="images/VIDEO GAME GACHA PITY RULE SYSTEM.png" alt="Gacha rules flowchart" loading="lazy">
+                        <h3>Simple Gacha Mechanics</h3>
+                    </a>
 
-                    <h3>Assignment Title</h3>
-                    <p>blah blah blah blah wahtever</p>
+                    <p>
+                        A simplified flowchart diagram of a video game's gacha mechanics
+                    </p>
                 </article>
 
                 <article class="project-card">
-                    <img src="" alt="">
+                    <a class="project-file" href="images/cpp-projects.zip" download>
+                        <img src="images/code_cover.png" alt="C++ practice projects">
+                        <h3>C++ Practice Exercise</h3>
+                    </a>
+
+                    <p>
+                        Numerous exercises of C++ code covering input/output, loops, and mathematical calculations.
+                    </p>
+                </article>
+
+                <article class="project-card">
+                    <a class="project-file" href="images/Java_Practice_Codes.zip" download>
+                        <img src="images/code_cover.png" alt="Java practice projects">
+                        <h3>Java Practice Exerises</h3>
+                    </a>
+
+                    <p>
+                        Numerous exercises of Java code similar to C++ exercises.
+                    </p>
                 </article>
             </div>
+            
         </section>
 
         <section id="contact">
             <h2>Contact Me</h2>
-            <p>Interested in Connecting? Send me an email.</p>
+            <p>Interested in Connecting? Find me here.</p>
 
-            <a class="button" href="mailto:zandro.delacruz@ciit.edu.ph">Email Me</a>
+            <div class="social-links">
+                <a class="social-link" href="mailto:zandro.delacruz@ciit.edu.ph" aria-label="Email Zandro" title="Emaiil">
+                    <i class="bi bi-envelope-fill" aria-hiddne="true"></i>
+                </a>
+
+                <a class="social-link" href="https://github.com/vstms76-netizen" target="_blank" rel="noopener noreferrer" aria-label="Visit my Github profile" title="GitHub">
+                    <i class="bi bi-github" aria-hidden="true"></i>
+                </a>
+
+                <a class="social-link" href="https://www.facebook.com/wholelottaturbulence" target="_blank" rel="noopener noreferrer" aria-label="Visit my facebook profile" title="Facebook">
+                    <i class="bi bi-facebook" aria-hidden="true"></i>
+                </a>
+            </div>
         </section>
     </main>
 
+    <footer class="site-footer">
+        <div class="footer-top">
+            <p>© 2026 Zandro Dela Cruz · Student Portfolio</p>
+
+            <a href="#home">Back to top ↑</a>
+        </div>
+
+        <p class="footer-disclosure">
+            Built with extensive ChatGPT assistance for HTML, CSS, and troubleshooting. Content and design deirection selected and customized by me.
+        </p>
+    </footer>
 </body>
 </html>

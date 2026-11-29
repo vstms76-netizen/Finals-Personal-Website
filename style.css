@@ -89,6 +89,7 @@ section {
     grid-template-columns: minmax(0, 1fr) 320px;
     align-items: center;
     gap:  64px;
+    position: relative;
 }
 
 .hero h1 {
@@ -397,6 +398,28 @@ section {
     padding: 24px;
 }
 
+.project-file, .project-file:visited, .project-file:hover, .project-file:focus, .project-file:active {
+    color: #f1efff;
+    text-decoration: none;
+}
+
+.project-file h3 {
+    font-family: "Barlow", Arial, sans-serif;
+}
+
+.project-file:hover h3 {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.project-file:focus-visible {
+    outline: 2px solid #b7a3ff;
+    outline-offset: 6px;
+    border-radius: 10px
+}
+
+
+
 @media (max-width: 600px) {
     .project-grid {
         grid-template-columns: 1fr;
@@ -491,7 +514,7 @@ html {
     margin-top: 28px;
 }
 
-.skilk-card {
+.skill-card {
     padding: 24px;
     background-color: rgba(32, 32, 48, 0.85);
     border: 1px solid rgba(183, 163, 255, 0.3);
@@ -532,7 +555,7 @@ html {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .skilk-card {
+    .skill-card {
         transition: none    ;
     }
 }
@@ -613,3 +636,178 @@ html {
     }
 }
 
+.education-section {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.education-section p {
+    color: #c5c5d5;
+    line-height: 1.7;
+}
+
+.education-card {
+    position: relative;
+    margin-top: 24px;
+    padding: 28px;
+    background-color: rgba(32, 32, 48, 0.85);
+    border: 1px solid rgba(183, 163, 255, 0.3);
+    border-left: 4px solid #b7a3ff;
+    border-radius: 16px;
+}
+
+.education-status {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: rgba(183, 163, 255, 0.12);
+    color: #b7a3ff;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.education-card h3 {
+    margin: 20px 0 8px;
+    font-family: "Barlow", Arial, sans-serif;
+    font-size: 24px;
+}
+
+.education-card .education-course {
+    margin-top: 0;
+    color: #f1efff;
+    font-weight: 700;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.hero-actions .button {
+    margin-top: 0;
+    border: 1px solid transparent;
+    text-align: center;
+}
+
+.hero-actions .button-outline {
+    background-color: transparent;
+    border-color: #b7a3ff;
+    color: #f1efff;
+    transition: background-color 0.25s ease;
+}
+
+.hero-actions .button-outline:hover, .hero-actions .button-outline:focus-visible {
+    background-color: rgba(183, 163, 255, 0.15);
+}
+
+.hero-actions .button:focus-visible {
+    outline: 2px solid #00cfff;
+    outline-offset: 5px;
+}
+
+.scroll-hint {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #c5c5d5;
+    font-size: 14px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.scroll-hint:hover, .scroll-hint:focus-visible {
+    color: #b7a3ff;
+}
+
+.scroll-hint:focus-visible {
+    outline: 2px solid #b7a3ff;
+    outline-offset: 6px;
+    border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-actions .button-outline {
+        transition: none;
+    }
+}
+
+#projects, #contact {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.social-link, .social-link:visited, .social-link:active {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    box-sizing:border-box;
+    width: 56px;
+    height: 56px;
+
+    background-color: rgba(32, 32, 48, 0.85);
+    border: 1px solid rgba(183, 163, 255, 0.4);
+    border-radius: 14px;
+
+    color:#f1efff;
+    font-size: 26px;
+    text-decoration: none;
+
+    transition:
+        background-color 0.2 ease,
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.social-link:hover, .social-link:focus-visible {
+    background-color: rgba(183, 163, 255, 0.15);
+    border-color: #b7a3ff;
+    color:#b7a3ff;
+}
+
+.social-link:focus-visible {
+    outline: 2px solid #00cfff;
+    outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .social-link {
+        transition: none;
+    }
+}
+
+.site-footer a:visited {
+    color: #b7a3ff;
+    text-decoration: none;
+}
+
+.site-footer a:hover, .site-footer a:focus-visible {
+    text-decoration: underline;
+    text-underline-offset:  5px;
+}
+
+.site-footer a:focus-visible {
+    outline: 2px solid #b7a3ff;
+    outline-offset: 5px;
+    border-radius: 4px;
+}
+
+.footer-disclosure {
+    max-width: 700px;
+    margin: 16px 0 5;
+}
